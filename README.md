@@ -42,6 +42,6 @@ To develop a deeper understanding of networking through continuous research, pra
 
 ⸻
 
-Author: Nebil Yohannes
+Author: Yohannes N.
 
 Documenting knowledge. Understanding systems. Solving problems.
